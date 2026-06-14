@@ -1,0 +1,59 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid;
+    border-color: rgb(195, 183, 183);
+    padding: 10px;
+     
+     
+}
+.navlink {
+    display: flex;
+    gap: 60px;
+    margin-left: 300px;
+    font-size: larger;
+    font-weight: bold;
+}
+.navlink a {
+    text-decoration: none;
+}
+.nav-search-icon {
+    margin-right: 100px;
+    font-size:x-large;
+}
+.image { 
+    position: relative;
+    width: 100%;}
+    .photo{
+        -webkit-mask-image: linear-gradient(to top, transparent 0%, black 50%);
+    mask-image: linear-gradient(to top, tranparent 0%, black 50%);
+}
+}
+.heading {
+    position: absolute;
+    top: 50%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    font-size: 100px;
+}
+.sub-heading {
+    font-size: 30px;
+}
+.heading2 {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    font-size: 100px;   
+}
+.sub-heading2 {
+    font-size: 50px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+.sub-heading3 {
+    font-size: 40px;
+}
